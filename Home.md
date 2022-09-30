@@ -1,7 +1,7 @@
 ```
 Author: giaminhhoang
 Branch: fortune_teller
-Commit: 040f597b83bbbfe90424a3ee16d6d02091005d21
+Commit: e8f7598e372f086bfc0b7f924afc3ec0edea2d29
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,13 +25,14 @@ Commit: 040f597b83bbbfe90424a3ee16d6d02091005d21
 
 +++ Expected output
 
-@@ -4,5 +4,6 @@
+@@ -4,6 +4,6 @@
 
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
 +
  Here is your description:
+-
  You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -45,6 +46,7 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 Here is your description:
+
 You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -66,13 +68,14 @@ You, the clever STL guru that eats UB for breakfast
 
 +++ Expected output
 
-@@ -4,5 +4,6 @@
+@@ -4,6 +4,6 @@
 
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
 +
  Here is your description:
+-
  I, the clever coding beast that finds errors quicker than the compiler
 
 ```
@@ -86,6 +89,7 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 Here is your description:
+
 I, the clever coding beast that finds errors quicker than the compiler
 
 ```
