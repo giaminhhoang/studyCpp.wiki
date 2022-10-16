@@ -1,7 +1,7 @@
 ```
 Author: giaminhhoang
-Branch: fortune_teller
-Commit: c7b6fd9f5d12e27b6f648e6f30fd8144105eba5c
+Branch: hw3_guessing_game
+Commit: 42302594c45467144a68c66d98d9cbc30640d3da
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -11,5 +11,108 @@ Commit: c7b6fd9f5d12e27b6f648e6f30fd8144105eba5c
 | Homework 2 | Fortune teller | Build succeeded | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
+| Homework 3 | Guessing game | Build succeeded | ✅ |
+|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess after some searching | ❌ |
+
+# Encountered errors
+
+<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
+
+
+**`Status code`** 13
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,7 +1,6 @@
+
+ Welcome to the GUESSING GAME!
+ I will generate a number and you will guess it!
+-Please provide the smallest number:
+-Please provide the largest number:
++Please provide the smallest number: 
++Please provide the largest number: 
+ I've generated a number. Try to guess it!
+-Please provide the next guess:
+-You've done it! You guessed the number 1 in 1 guesses!
++Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
+
+```
+
+**`stdout`**
+```
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number:
+Please provide the largest number:
+I've generated a number. Try to guess it!
+Please provide the next guess:
+You've done it! You guessed the number 1 in 1 guesses!
+
+```
+
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
+
+
+**`Status code`** 13
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1,11 +1,8 @@
+
+ Welcome to the GUESSING GAME!
+ I will generate a number and you will guess it!
+-Please provide the smallest number:
+-Please provide the largest number:
++Please provide the smallest number: 
++Please provide the largest number: 
+ I've generated a number. Try to guess it!
+-Please provide the next guess:
+-Your number is too small. Try again!
+-Please provide the next guess:
+-Your number is too big. Try again!
+-Please provide the next guess:
+-You've done it! You guessed the number 1 in 3 guesses!
++Please provide the next guess: Your number is too small. Try again!
++Please provide the next guess: Your number is too big. Try again!
++Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
+
+```
+
+**`stdout`**
+```
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number:
+Please provide the largest number:
+I've generated a number. Try to guess it!
+Please provide the next guess:
+Your number is too small. Try again!
+Please provide the next guess:
+Your number is too big. Try again!
+Please provide the next guess:
+You've done it! You guessed the number 1 in 3 guesses!
+
+```
+
+
+--------
+
+</details>
+
 --------
 With ❤️ from Homework Bot 🤖
