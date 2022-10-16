@@ -1,7 +1,7 @@
 ```
 Author: giaminhhoang
 Branch: hw3_guessing_game
-Commit: c54d370d7bf89d77f1588f4c0bb8ccd5a2fefcb7
+Commit: 9839f1b2f14d4ef9311024899c006e167a01a530
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -28,15 +28,16 @@ Commit: c54d370d7bf89d77f1588f4c0bb8ccd5a2fefcb7
 
 +++ Expected output
 
-@@ -3,4 +3,6 @@
+@@ -3,6 +3,6 @@
 
  Please provide the smallest number: 
  Please provide the largest number: 
  I've generated a number. Try to guess it!
--Please provide the next guess: Your number is too small. Try again! Please provide the next guess: Your number is too big. Try again! Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
+-Please provide the next guess: Your number is too small. Try again! 
+-Please provide the next guess: Your number is too big. Try again! 
 +Please provide the next guess: Your number is too small. Try again!
 +Please provide the next guess: Your number is too big. Try again!
-+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
+ Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
@@ -47,7 +48,9 @@ I will generate a number and you will guess it!
 Please provide the smallest number: 
 Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess: Your number is too small. Try again! Please provide the next guess: Your number is too big. Try again! Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
+Please provide the next guess: Your number is too small. Try again! 
+Please provide the next guess: Your number is too big. Try again! 
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 ```
 
 
