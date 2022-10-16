@@ -1,7 +1,7 @@
 ```
 Author: giaminhhoang
 Branch: hw3_guessing_game
-Commit: 9839f1b2f14d4ef9311024899c006e167a01a530
+Commit: 38f7c83c2f9efe3a5cdb0590966766227842ab4e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,50 +13,6 @@ Commit: 9839f1b2f14d4ef9311024899c006e167a01a530
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
-|  |  | Guess after some searching | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
-
-
-**`Status code`** 13
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -3,6 +3,6 @@
-
- Please provide the smallest number: 
- Please provide the largest number: 
- I've generated a number. Try to guess it!
--Please provide the next guess: Your number is too small. Try again! 
--Please provide the next guess: Your number is too big. Try again! 
-+Please provide the next guess: Your number is too small. Try again!
-+Please provide the next guess: Your number is too big. Try again!
- Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
-
-```
-
-**`stdout`**
-```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess: Your number is too small. Try again! 
-Please provide the next guess: Your number is too big. Try again! 
-Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
-```
-
-
---------
-
-</details>
-
+|  |  | Guess after some searching | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
